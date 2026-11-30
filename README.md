@@ -28,7 +28,7 @@ A workflow in [Make](https://www.make.com/) (an automation tool) that handles th
 4. **Shift full:** AI drafts a different email that thanks them and asks if they can **serve the same day next week**. It promises nothing.
 5. The email is saved as a **Gmail draft**, and a row is added to a **log sheet** recording what was created.
 
-![The Make scenario: a form triggers two spreadsheet lookups, a router splits "Under cap" and "Full", and each path drafts an email and logs it](images/make-scenario.png)
+![The Make scenario: a form triggers two spreadsheet lookups, a router splits "Under cap" and "Full", and each path drafts an email and logs it](MakeScenario.png)
 
 **What it deliberately won't do:** send emails on its own, promise a spot, move a volunteer to another shift, or guess when a shift is missing.
 
