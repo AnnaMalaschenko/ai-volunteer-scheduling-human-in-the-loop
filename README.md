@@ -94,3 +94,6 @@ Google Forms, Google Sheets, Make, Google Gemini, and Gmail.
 - `README.md`: this overview
 - `images/make-scenario.png`: the workflow diagram
 - `MakeBuild.blueprint.json`: the exported Make workflow (the credentials are not included, so it must be reconnected to your own accounts to run)
+
+## AI Use Disclaimer
+- `README.md` was drafted with help from Claude, then reviewed and edited by me.
