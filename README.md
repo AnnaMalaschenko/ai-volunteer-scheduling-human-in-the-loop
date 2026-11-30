@@ -50,11 +50,11 @@ The workflow has no step that can send an email, so a human decision always sits
 
 I owned three areas of the capstone:
 
-- **Discovery.** I interviewed Linden Street staff, documented the evidence, and traced each finding to a named person and a dated interview. A **follow-up interview with Gloria** filled a gap our earlier research had left. It uncovered the Tuesday/Thursday schedule, the arrival and parking instructions, and her concern about **overcrowding**. That concern is why shift caps are adjustable and why the "full" email asks about next week instead of redirecting people.
+- **Discovery.** I interviewed Linden Street staff, documented the evidence, and traced each finding to a named person and a dated interview. A **follow-up interview with Gloria** filled a gap our earlier research had left. It uncovered the Tuesday/Thursday schedule, the arrival and parking instructions, and her concern about **overcrowding**. That concern is why shift caps are adjustable by Gloria.
 - **Governance.** I wrote the one-page governance summary, flagging three risks and the routing message that escalates each to an advisor. They are: a case manager pasting family intake notes into a personal ChatGPT account, a request to put an "AI story" in a board-facing annual report, and the use of free AI and automation tools with real volunteer names. I also proposed a first step the nonprofit could take this month: a written technology and AI-use policy.
 - **Team self-check.** I scored the team against the capstone checklist and documented who did what.
 
-Kay led readiness diagnosis and solution design. Mackayla built and tested the automation and wrote the handoff guide.
+Kay led readiness diagnosis, solution design, and the panel presentation plan. Mackayla built and tested the automation, wrote the handoff guide, and ran the demo.
 
 ## Why It Matters
 
@@ -96,4 +96,4 @@ Google Forms, Google Sheets, Make, Google Gemini, and Gmail.
 - `MakeBuild.blueprint.json`: the exported Make workflow (the credentials are not included, so it must be reconnected to your own accounts to run)
 
 ## AI Use Disclaimer
-- `README.md` was drafted with help from Claude, then reviewed and edited by me.
+- `README.md` was drafted with help from Claude, then reviewed and edited by Anna Malaschenko.
